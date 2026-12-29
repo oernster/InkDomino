@@ -1,0 +1,8 @@
+{
+  "id": "inkdomino",
+  "name": "InkDomino",
+  "description": "Five games of dominoes for two to four: people or the computer, clocks, kept games and local ratings.",
+  "application": "inkdomino",
+  "qtfb": true,
+  "supportsRotation": true
+}
