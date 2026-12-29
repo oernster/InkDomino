@@ -87,9 +87,9 @@ so such a player is called by the number of their seat there.
 ## Looks
 
 **Tiles that look like objects, beside two sets that are plain.** Ivory and walnut please the eye. The panel shows deep shades less
-clearly than pure ones, so there is a look with pure colours and one with none.
+clearly than pure ones, so there is a look in black and white with a colour for each number and one in yellow and blue.
 
-**High contrast lies on white alone.** Its black borders would sink into felt or wood. The choice of a table goes away with it.
+**The yellow tiles lie on white alone.** Their black borders would sink into felt or wood. The choice of a table goes away with it.
 
 **The pips are drawn by the app, never part of a picture.** A picture with the wrong number of pips would be a wrong tile. Light and shade on them are simpler
 for it.

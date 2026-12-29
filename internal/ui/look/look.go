@@ -62,7 +62,7 @@ type Art struct {
 	bare    bool // a picture is missing
 }
 
-// New reads the pictures. Where one cannot be read the error names it and the high contrast tiles on white, which
+// New reads the pictures. Where one cannot be read the error names it and the colour tiles on white, which
 // need none, stand in for all of them.
 func New(f *canvas.Fonts) (*Art, error) { return from(f, art) }
 
@@ -86,12 +86,12 @@ func from(f *canvas.Fonts, files fs.FS) (*Art, error) {
 	return a, bad
 }
 
-// can is the style asked for, else the one that needs no picture. High contrast is always on white.
+// can is the style asked for, else the one that needs no picture. Colour is always on white.
 func (a *Art) can(s Style) Style {
 	if a.bare {
-		s.Look = application.HighContrast
+		s.Look = application.Colour
 	}
-	if s.Look == application.HighContrast {
+	if s.Look == application.Colour {
 		s.Cloth = application.White
 	}
 	return s

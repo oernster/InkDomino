@@ -31,6 +31,7 @@ type made struct {
 	edge           color.RGBA
 	near, far      float64 // the edge above and on the left, below and on the right
 	line, pip, rim float64
+	ground         color.RGBA // of a face with no sheet
 	ink, rimmed    color.RGBA
 	shine          color.RGBA // on a pip; none without colour
 	pinned         bool
@@ -41,8 +42,8 @@ var looks = [application.Looks]made{
 		ink: painted.IvoryPip, rimmed: painted.IvoryRim, shine: painted.Shine},
 	application.Walnut: {sheet: walnut, edge: painted.WalnutRim, near: .035, far: .035, line: .022, pip: .098, rim: .1, pinned: true,
 		ink: painted.WalnutPip, rimmed: painted.WalnutCut},
-	application.Plain:        {edge: theme.Black, near: .045, far: .045, line: .04, pip: .105, rim: .21, ink: theme.Black, rimmed: theme.Black},
-	application.HighContrast: {edge: theme.Black, near: .06, far: .06, line: .04, pip: .105, rim: 0, ink: theme.Black, rimmed: theme.Black},
+	application.Plain:  {edge: theme.Black, near: .045, far: .045, line: .04, pip: .105, rim: .21, ground: theme.White, ink: theme.Black, rimmed: theme.Black},
+	application.Colour: {edge: theme.Black, near: .06, far: .06, line: .04, pip: .105, rim: 0, ground: theme.Yellow, ink: theme.Blue, rimmed: theme.Blue},
 }
 
 // pips are where those of a half lie on an upright tile, in steps from its middle.
@@ -139,7 +140,7 @@ func (a *Art) faced(img *image.RGBA, f face) {
 			}
 			over(&p, under, covers(whole.away(x, y)))
 			if d := top.away(x, y); d < .5 {
-				ground := theme.White
+				ground := m.ground
 				if m.sheet != "" {
 					ground = lit(cut(a.sheets[m.sheet], px, py, from, size), top, x, y, d, c)
 				}
@@ -213,8 +214,8 @@ func (a *Art) backed(img *image.RGBA, l application.Look) {
 	whole := box{e, e, w - e, h - e, corner * c}
 	at, wide, gold := in*c, max(1, line*c), painted.Gold
 	flat := theme.Grey
-	if l == application.HighContrast {
-		flat = theme.Black
+	if l == application.Colour {
+		flat = theme.Blue
 	}
 	rich := l == application.Ivory || l == application.Walnut
 	if !rich {

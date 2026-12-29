@@ -157,7 +157,7 @@ func (t *Desk) plate(seat int) Plate {
 // key tells what each mark on the page means (FR-006).
 func (t *Desk) key(v *Table) string {
 	frame := "Yellow frame"
-	if t.Look() == HighContrast {
+	if t.Look() == Colour {
 		frame = "White frame"
 	}
 	var out []string

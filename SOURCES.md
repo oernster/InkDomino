@@ -20,7 +20,7 @@ was used or pictured.
 | `walnut.jpg` | `f684a4cb7f524dc72fdbe3916a10ff3f4a401d912864e212612860d7b134820f` | the faces of the walnut tiles |
 | `wood.jpg` | `53367afddd34d82d482994d416d0a48c9bc541a70791124db96ad3c773ced35a` | the dark wood |
 
-The app draws the rest as it runs: the light on a tile, its pips, its brass pin, the plain and the high contrast tiles, the white
+The app draws the rest as it runs: the light on a tile, its pips, its brass pin, the plain and the coloured tiles, the white
 table and every sign.
 
 ## The icon

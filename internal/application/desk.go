@@ -157,10 +157,10 @@ func (t *Desk) Opened() {
 	t.covers()
 }
 
-// Look is the look of the tiles in use and Cloth what they lie on; High contrast is always on white.
+// Look is the look of the tiles in use and Cloth what they lie on; Colour is always on white.
 func (t *Desk) Look() Look { return Look(t.S.Look) }
 func (t *Desk) Cloth() Cloth {
-	if t.Look() == HighContrast {
+	if t.Look() == Colour {
 		return White
 	}
 	return t.s.Cloth

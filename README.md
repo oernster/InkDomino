@@ -51,7 +51,7 @@ likes a quiet game with no sound, no advert and no timer they did not ask for.
 - **Players** with names written by hand or typed, their matches and deals by game, a local rating.
 - **Games** all kept, found by game, player and state, played through tile by tile once they are over. An unfinished one can be
   deleted; a finished one stays.
-- **Four looks:** Ivory, Walnut, Plain and High contrast, on green felt, dark wood or white. Figures can stand in for the pips.
+- **Four looks:** Ivory, Walnut, Plain and Colour, on green felt, dark wood or white. Figures can stand in for the pips.
 - **Notes by hand** on a finished match.
 - **How to play** in sixteen short pages, the rules of each game among them.
 - **Turns with the tablet** between a landscape and a portrait layout; a hand in view is covered when it does.

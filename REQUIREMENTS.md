@@ -411,7 +411,7 @@ Acceptance: Draw: "Open ends: 3 and 4". All Fives after move 7 of the nine: "Ope
 
 **FR-079 The last tile** (Should, phase 1)
 InkDomino shall mark the last tile played with a frame until the next is played and say so under the board.
-Acceptance: one tile of the board has it, in every look: yellow within black, in High contrast white within black.
+Acceptance: one tile of the board has it, in every look: yellow within black, in Colour white within black since its tiles are yellow.
 
 ### 3.7 The hand and a turn
 
@@ -672,8 +672,8 @@ Acceptance: "No, keep it" leaves every file as it was.
 ### 3.13 Looks
 
 **FR-150 Four looks** (Must, phase 1)
-InkDomino shall offer four sets of tiles: Ivory with a back of dark wood and a brass pin, Walnut, Plain and High contrast.
-Acceptance: Plain has pips in a pure colour for each number; High contrast is black pips on white with a black border, on a white table, with no picture. A test draws every one of the 28 tiles both
+InkDomino shall offer four sets of tiles: Ivory with a back of dark wood and a brass pin, Walnut, Plain and Colour.
+Acceptance: Plain has pips in a pure colour for each number; Colour is blue pips on yellow with a black border, on a white table, with no picture. A test draws every one of the 28 tiles both
 ways round in each.
 
 **FR-151 The pips are drawn, not painted** (Must, phase 1)
@@ -693,11 +693,11 @@ Where a player chooses Numbers in Looks, InkDomino shall draw a figure on each h
 Acceptance: at a cell of 50 px, the smallest there is, the text is 39 px; every figure lies inside its half.
 
 **FR-155 Tables** (Should, phase 1)
-InkDomino shall offer the table in green felt, dark wood and plain white, apart from the tiles. High contrast always lies on white.
+InkDomino shall offer the table in green felt, dark wood and plain white, apart from the tiles. Colour always lies on white.
 Acceptance: in each of the nine pairs a tile stands out from its table by its edge; seen on a computer, not yet on the tablet.
 
 **FR-156 A picture that is missing** (Should, phase 1; the failure path of FR-150)
-If a picture of a look or a table cannot be read, then InkDomino shall draw High contrast tiles on white and write it in the log.
+If a picture of a look or a table cannot be read, then InkDomino shall draw Colour tiles on white and write it in the log.
 Acceptance: with each picture taken away the match goes on and every pip can be counted.
 
 **FR-157 Seen before it is chosen** (Could, phase 1)
@@ -873,7 +873,7 @@ table is drawn after the start it took up to 250 ms, since what is kept of it is
 - *What is compared:* (a) the curtain drawn once; (b) black, then white, then the curtain; (c) the curtain with a pattern of pips over every half, the same each time, so
   that a trace has nothing to stand out from; (d) each of these with AppLoad's full refresh, which the shared client does not offer and which made matters worse after
   rubbing out.
-- *How:* High contrast tiles, since they leave the strongest trace, 7 in the hand in view for 5 seconds and again for 60 seconds, then covered. Photographs from above and at a
+- *How:* Plain tiles with numbers, since black on white leaves the strongest trace, 7 in the hand in view for 5 seconds and again for 60 seconds, then covered. Photographs from above and at a
   low angle in daylight and under a lamp after 1, 5, 30 and 300 seconds. The same at a cold panel (about 10 °C) if it can be had.
 - *Pass:* three readers who did not see the hands each name the tile in each of 140 places (20 hands of 7), looking at the tablet from 30 cm. By blind chance 15 of 420 are right;
   21 is the most that chance gives 95 times in 100 (binomial, 420 tries at 1 in 28).

@@ -51,7 +51,7 @@ const (
 	Ivory Look = iota
 	Walnut
 	Plain
-	HighContrast
+	Colour
 	Looks // the number of them
 )
 

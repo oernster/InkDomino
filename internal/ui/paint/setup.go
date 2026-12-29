@@ -201,8 +201,8 @@ func (p *Painter) toggles(g *page, of []application.Toggle, x, y, w int) int {
 // looks is the page of tiles and tables (FR-150 to FR-157).
 func (p *Painter) looks(g *page, d *application.Desk) {
 	const apart, between, in, up, spare, namePx, whatPx, used = 20, 14, 24, 22, 130, 44, 34, 10
-	what := [application.Looks]string{"Aged ivory on dark wood, a brass pin", "Dark walnut with light pips", "White tiles, a colour for each number", "Black on white, no pictures"}
-	names := [application.Looks]string{"Ivory", "Walnut", "Plain", "High contrast"}
+	what := [application.Looks]string{"Aged ivory on dark wood, a brass pin", "Dark walnut with light pips", "White tiles, a colour for each number", "Yellow tiles, blue pips"}
+	names := [application.Looks]string{"Ivory", "Walnut", "Plain", "Colour"}
 	const apartFrom = "The last tile and the places to play are told apart by frame, dashes and number, so no look needs its colours."
 	g.Titled("Looks", "Tiles and table", p.Mark)
 	columns, h := gameroom.Pick(g.Wide, 2, 1), gameroom.Pick(g.Wide, 424, 328)
@@ -229,7 +229,7 @@ func (p *Painter) looks(g *page, d *application.Desk) {
 		w = all
 	}
 	x := margin
-	if d.Look() != application.HighContrast { // that one is always on white
+	if d.Look() != application.Colour { // that one is always on white
 		on := [application.Cloths]string{"Green felt", "Dark wood", "White"}
 		gameroom.Choose(g, rect(x, y, w, rowH), "Table", gamedesk.Choices(int(d.Cloth()), on[:]...), choicePx, application.SetCloth, 0)
 		if x += w + apart; !g.Wide {

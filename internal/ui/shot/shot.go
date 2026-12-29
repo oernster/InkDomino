@@ -210,7 +210,7 @@ func All() []Sample {
 		k.Restart()
 		return does(&k, of...)
 	}
-	contrast := tap.On(gamedesk.SetLook, int(application.HighContrast))
+	contrast := tap.On(gamedesk.SetLook, int(application.Colour))
 	out := []Sample{
 		{Name: "front", Desk: from(tap.On(gamedesk.GoHome, 0))},
 		{Name: "new-game", Desk: does(sample.New(), tap.On(gamedesk.GoNew, 0))},

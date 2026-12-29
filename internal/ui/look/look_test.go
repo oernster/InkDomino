@@ -56,6 +56,8 @@ func marked(l application.Look, c color.RGBA) bool {
 		return grey < 90
 	case application.Walnut:
 		return grey > 180
+	case application.Colour:
+		return grey < 128
 	}
 	return min(c.R, c.G, c.B) < 128
 }
@@ -141,8 +143,8 @@ func TestNumbers(t *testing.T) {
 	t.Parallel()
 	a := whole(t)
 	for _, k := range sides {
-		with := alone(a, Style{Look: application.HighContrast, Figures: true}, 6, 3, image.Pt(k, 2*k))
-		bare := alone(a, Style{Look: application.HighContrast}, 0, 0, image.Pt(k, 2*k))
+		with := alone(a, Style{Look: application.Colour, Figures: true}, 6, 3, image.Pt(k, 2*k))
+		bare := alone(a, Style{Look: application.Colour}, 0, 0, image.Pt(k, 2*k))
 		var box image.Rectangle
 		for y := range k * 2 {
 			for x := range k {
@@ -195,7 +197,7 @@ func TestATileStandsOut(t *testing.T) {
 func TestAPictureThatIsMissing(t *testing.T) {
 	t.Parallel()
 	f := fonts(t)
-	want := some(whole(t), Style{Look: application.HighContrast})
+	want := some(whole(t), Style{Look: application.Colour})
 	good := fstest.MapFS{}
 	files, err := fs.Glob(art, "art/*")
 	if err != nil {
@@ -222,7 +224,7 @@ func TestAPictureThatIsMissing(t *testing.T) {
 			t.Errorf("%s: %v does not name it", name, err)
 		}
 		if got := some(a, Style{Look: application.Walnut, Cloth: application.Wood}); !slices.Equal(got.Pix, want.Pix) {
-			t.Errorf("without %s the table is not the high contrast one", name)
+			t.Errorf("without %s the table is not the colour one", name)
 		}
 	}
 }

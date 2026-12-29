@@ -247,7 +247,7 @@ func TestAStateOfNonsense(t *testing.T) {
 	}
 }
 
-// FR-154 and FR-155: looks, tables and numbers are chosen apart; High contrast is always on white.
+// FR-154 and FR-155: looks, tables and numbers are chosen apart; Colour is always on white.
 func TestLooks(t *testing.T) {
 	t.Parallel()
 	k := sample.New()
@@ -261,7 +261,7 @@ func TestLooks(t *testing.T) {
 	if !strings.HasPrefix(k.Table().Key, "Yellow frame:") {
 		t.Errorf("%q", k.Table().Key)
 	}
-	k.Do(gamedesk.SetLook, int(HighContrast))
+	k.Do(gamedesk.SetLook, int(Colour))
 	if k.Cloth() != White || !strings.HasPrefix(k.Table().Key, "White frame:") {
 		t.Errorf("%v, %q", k.Cloth(), k.Table().Key)
 	}

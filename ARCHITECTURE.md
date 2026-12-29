@@ -166,7 +166,7 @@ kept, its name ending in `.unread`; the front page says so.
 | Threads of an opponent | one | three of the four cores | taps and drawing keep the others; 500 deals were enough |
 | A hand of many tiles | smaller tiles, then rows | scrolling | every tile is in sight at once |
 | The table's page | the hand under the board in both layouts | the hand beside the board | a hand grows sideways |
-| A look whose picture is missing | High contrast on white stands in | the app stops | a match can go on without ivory |
+| A look whose picture is missing | Colour on white stands in | the app stops | a match can go on without ivory |
 
 See [TESTING.md](TESTING.md) for the gate and what each suite proves;
 [DEVELOPMENT.md](DEVELOPMENT.md) says how to build it.

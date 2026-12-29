@@ -176,11 +176,11 @@ func rounded(x0, y0, x1, y1, r float64) (out [][2]float64) {
 	return out
 }
 
-// last goes round the last tile: yellow in black, so that it shows on any ground, white where there are no colours.
+// last goes round the last tile: yellow in black, so that it shows on any ground, white where the tiles are yellow.
 func (m marks) last(r image.Rectangle) {
 	const out, wide, round, brightOut, brightWide, brightRound = 7, 12, 17, 4.5, 6.5, 15
 	col := theme.Yellow
-	if m.look == application.HighContrast {
+	if m.look == application.Colour {
 		col = theme.White
 	}
 	m.frame(r, out, wide, round, theme.Black)
