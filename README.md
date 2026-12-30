@@ -64,7 +64,7 @@ old; the clock itself is not. When nobody has touched the tablet for five minute
 A rating is worked out on this tablet from its own matches. It says nothing beyond them. Matches with the computer
 or with more than two players change no rating.
 
-It asks for no account, uses no AI service and never opens a network connection.
+It asks for no account, has no active AI in the software and never opens a network connection.
 
 ## What the curtain cannot hide
 
